@@ -1,0 +1,1522 @@
+{
+  "restaurants": [
+    {
+      "id": "res_1",
+      "name": "Spicy Bites",
+      "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398",
+      "avgRating": 4.4,
+      "cuisines": [
+        "North Indian"
+      ],
+      "costForTwo": 400,
+      "deliveryTime": 30,
+      "promoted": true,
+      "menu": [
+        {
+          "title": "Biryani",
+          "items": [
+            {
+              "id": "i1",
+              "name": "Chicken Biryani",
+              "price": 250,
+              "image": "https://images.unsplash.com/photo-1563379091339-03246963d29d"
+            },
+            {
+              "id": "i7",
+              "name": "Mutton Biryani",
+              "price": 320,
+              "image": "https://images.unsplash.com/photo-1604908176997-4311a5d4f1a2"
+            },
+            {
+              "id": "i8",
+              "name": "Veg Biryani",
+              "price": 200,
+              "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7"
+            }
+          ]
+        },
+        {
+          "title": "Curries",
+          "items": [
+            {
+              "id": "i2",
+              "name": "Paneer Curry",
+              "price": 200,
+              "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa9a8d"
+            },
+            {
+              "id": "i4",
+              "name": "Butter Chicken",
+              "price": 280,
+              "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398"
+            },
+            {
+              "id": "i9",
+              "name": "Dal Tadka",
+              "price": 150,
+              "image": "https://images.unsplash.com/photo-1626500154745-bd16c9b3d3c7"
+            }
+          ]
+        },
+        {
+          "title": "Rice & Noodles",
+          "items": [
+            {
+              "id": "i3",
+              "name": "Veg Fried Rice",
+              "price": 180,
+              "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b"
+            },
+            {
+              "id": "i6",
+              "name": "Veg Noodles",
+              "price": 160,
+              "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246"
+            },
+            {
+              "id": "i10",
+              "name": "Chicken Fried Rice",
+              "price": 220,
+              "image": "https://images.unsplash.com/photo-1604908176948-1e4a9ccab696"
+            }
+          ]
+        },
+        {
+          "title": "South Indian",
+          "items": [
+            {
+              "id": "i5",
+              "name": "Masala Dosa",
+              "price": 120,
+              "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0"
+            },
+            {
+              "id": "i11",
+              "name": "Idli Sambar",
+              "price": 80,
+              "image": "https://images.unsplash.com/photo-1626776876729-bab4369a5a5c"
+            },
+            {
+              "id": "i12",
+              "name": "Medu Vada",
+              "price": 90,
+              "image": "https://images.unsplash.com/photo-1630383249896-424e482df921"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_2",
+      "name": "Green Leaf",
+      "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0",
+      "avgRating": 4.2,
+      "cuisines": [
+        "South Indian"
+      ],
+      "costForTwo": 250,
+      "deliveryTime": 25,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Dosa Specials",
+          "items": [
+            {
+              "id": "i7",
+              "name": "Masala Dosa",
+              "price": 120,
+              "image": "..."
+            },
+            {
+              "id": "i9",
+              "name": "Plain Dosa",
+              "price": 100,
+              "image": "..."
+            },
+            {
+              "id": "i10",
+              "name": "Rava Dosa",
+              "price": 130,
+              "image": "..."
+            }
+          ]
+        },
+        {
+          "title": "Breakfast",
+          "items": [
+            {
+              "id": "i8",
+              "name": "Idli",
+              "price": 60,
+              "image": "..."
+            },
+            {
+              "id": "i11",
+              "name": "Vada",
+              "price": 70,
+              "image": "..."
+            }
+          ]
+        },
+        {
+          "title": "Special Items",
+          "items": [
+            {
+              "id": "i12",
+              "name": "Uttapam",
+              "price": 140,
+              "image": "..."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_3",
+      "name": "Pizza Hub",
+      "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65",
+      "avgRating": 4.1,
+      "cuisines": [
+        "Italian"
+      ],
+      "costForTwo": 500,
+      "deliveryTime": 35,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Classic Pizzas",
+          "items": [
+            {
+              "id": "i9",
+              "name": "Margherita",
+              "price": 300,
+              "image": "https://images.unsplash.com/photo-1601924928376-4bfa4f2a61b5"
+            },
+            {
+              "id": "i10",
+              "name": "Farmhouse",
+              "price": 350,
+              "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65"
+            }
+          ]
+        },
+        {
+          "title": "Non-Veg Pizzas",
+          "items": [
+            {
+              "id": "i11",
+              "name": "Pepperoni",
+              "price": 400,
+              "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e"
+            },
+            {
+              "id": "i13",
+              "name": "BBQ Chicken Pizza",
+              "price": 420,
+              "image": "https://images.unsplash.com/photo-1548365328-9f547fb0953d"
+            }
+          ]
+        },
+        {
+          "title": "Special Pizzas",
+          "items": [
+            {
+              "id": "i12",
+              "name": "Veggie Supreme",
+              "price": 380,
+              "image": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e"
+            },
+            {
+              "id": "i14",
+              "name": "Cheese Burst",
+              "price": 450,
+              "image": "https://images.unsplash.com/photo-1541745537411-b8046d66c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_4",
+      "name": "Burger Town",
+      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349",
+      "avgRating": 4.0,
+      "cuisines": [
+        "Fast Food"
+      ],
+      "costForTwo": 300,
+      "deliveryTime": 20,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Veg Burgers",
+          "items": [
+            {
+              "id": "i15",
+              "name": "Veg Burger",
+              "price": 120,
+              "image": "https://images.unsplash.com/photo-1550547660-d9450f859349"
+            },
+            {
+              "id": "i17",
+              "name": "Cheese Burger",
+              "price": 140,
+              "image": "https://images.unsplash.com/photo-1553979459-d2229ba7433b"
+            },
+            {
+              "id": "i19",
+              "name": "Paneer Burger",
+              "price": 130,
+              "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092"
+            }
+          ]
+        },
+        {
+          "title": "Chicken Burgers",
+          "items": [
+            {
+              "id": "i16",
+              "name": "Chicken Burger",
+              "price": 150,
+              "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086"
+            },
+            {
+              "id": "i20",
+              "name": "Spicy Chicken Burger",
+              "price": 170,
+              "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5"
+            }
+          ]
+        },
+        {
+          "title": "Premium Burgers",
+          "items": [
+            {
+              "id": "i18",
+              "name": "Double Patty Burger",
+              "price": 180,
+              "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_5",
+      "name": "Biryani House",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400",
+      "avgRating": 4.5,
+      "cuisines": [
+        "Biryani"
+      ],
+      "costForTwo": 450,
+      "deliveryTime": 28,
+      "promoted": true,
+      "menu": [
+        {
+          "title": "Chicken Biryani",
+          "items": [
+            {
+              "id": "i21",
+              "name": "Hyderabadi Biryani",
+              "price": 280,
+              "image": "https://images.unsplash.com/photo-1563379091339-03246963d29d"
+            },
+            {
+              "id": "i23",
+              "name": "Chicken Dum Biryani",
+              "price": 300,
+              "image": "https://images.unsplash.com/photo-1633945274309-2c16b1c1d2c9"
+            }
+          ]
+        },
+        {
+          "title": "Veg Biryani",
+          "items": [
+            {
+              "id": "i22",
+              "name": "Veg Biryani",
+              "price": 220,
+              "image": "https://images.unsplash.com/photo-1604908176997-431a4c4c1c72"
+            },
+            {
+              "id": "i26",
+              "name": "Paneer Biryani",
+              "price": 260,
+              "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976"
+            }
+          ]
+        },
+        {
+          "title": "Special Biryani",
+          "items": [
+            {
+              "id": "i24",
+              "name": "Mutton Biryani",
+              "price": 350,
+              "image": "https://images.unsplash.com/photo-1604908554021-5c1b0c6a5e0b"
+            },
+            {
+              "id": "i25",
+              "name": "Egg Biryani",
+              "price": 240,
+              "image": "https://images.unsplash.com/photo-1625944525533-473f1d3c0c8b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_6",
+      "name": "Tandoori Nights",
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950",
+      "avgRating": 4.3,
+      "cuisines": [
+        "North Indian"
+      ],
+      "costForTwo": 500,
+      "deliveryTime": 32,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Tandoori Specials",
+          "items": [
+            {
+              "id": "i27",
+              "name": "Tandoori Chicken",
+              "price": 300,
+              "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950"
+            },
+            {
+              "id": "i28",
+              "name": "Paneer Tikka",
+              "price": 250,
+              "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa9a8d"
+            }
+          ]
+        },
+        {
+          "title": "Starters (Indian)",
+          "items": [
+            {
+              "id": "i29",
+              "name": "Chicken 65",
+              "price": 280,
+              "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7"
+            },
+            {
+              "id": "i32",
+              "name": "Fish Fry",
+              "price": 320,
+              "image": "https://images.unsplash.com/photo-1617196038435-1e8f9f7b5f2c"
+            }
+          ]
+        },
+        {
+          "title": "Indo-Chinese",
+          "items": [
+            {
+              "id": "i30",
+              "name": "Veg Manchurian",
+              "price": 220,
+              "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398"
+            },
+            {
+              "id": "i31",
+              "name": "Chilli Paneer",
+              "price": 260,
+              "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_7",
+      "name": "Chinese Wok",
+      "image": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=400",
+      "avgRating": 4.1,
+      "cuisines": [
+        "Chinese"
+      ],
+      "costForTwo": 350,
+      "deliveryTime": 27,
+      "promoted": true,
+      "menu": [
+        {
+          "title": "Noodles",
+          "items": [
+            {
+              "id": "i33",
+              "name": "Veg Noodles",
+              "price": 180,
+              "image": "https://images.unsplash.com/photo-1604908176997-431a4c4c1c72"
+            },
+            {
+              "id": "i35",
+              "name": "Chicken Noodles",
+              "price": 210,
+              "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246"
+            },
+            {
+              "id": "i37",
+              "name": "Schezwan Noodles",
+              "price": 220,
+              "image": "https://images.unsplash.com/photo-1626804475297-41608ea09aeb"
+            }
+          ]
+        },
+        {
+          "title": "Fried Rice",
+          "items": [
+            {
+              "id": "i34",
+              "name": "Veg Fried Rice",
+              "price": 170,
+              "image": "https://images.unsplash.com/photo-1604908177522-402a6f2d14c4"
+            },
+            {
+              "id": "i36",
+              "name": "Chicken Fried Rice",
+              "price": 200,
+              "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b"
+            },
+            {
+              "id": "i38",
+              "name": "Egg Fried Rice",
+              "price": 190,
+              "image": "https://images.unsplash.com/photo-1625944525533-473f1d3c0c8b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_8",
+      "name": "Dosa Plaza",
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=400",
+      "avgRating": 4.2,
+      "cuisines": [
+        "South Indian"
+      ],
+      "costForTwo": 200,
+      "deliveryTime": 22,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Dosa",
+          "items": [
+            {
+              "id": "i39",
+              "name": "Plain Dosa",
+              "price": 80,
+              "image": "https://images.unsplash.com/photo-1589307004394-8f6b6c52d7b1"
+            },
+            {
+              "id": "i40",
+              "name": "Rava Dosa",
+              "price": 100,
+              "image": "https://images.unsplash.com/photo-1601050690598-0b1fef7c3d1c"
+            },
+            {
+              "id": "i41",
+              "name": "Masala Dosa",
+              "price": 120,
+              "image": "https://images.unsplash.com/photo-1610192244261-3f33de3f55e3"
+            },
+            {
+              "id": "i42",
+              "name": "Mysore Masala Dosa",
+              "price": 140,
+              "image": "https://images.unsplash.com/photo-1630383249896-424e482df921"
+            },
+            {
+              "id": "i43",
+              "name": "Onion Dosa",
+              "price": 110,
+              "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976"
+            },
+            {
+              "id": "i44",
+              "name": "Set Dosa",
+              "price": 90,
+              "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_9",
+      "name": "Rolls King",
+      "image": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=400",
+      "avgRating": 4.0,
+      "cuisines": [
+        "Rolls"
+      ],
+      "costForTwo": 180,
+      "deliveryTime": 18,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Rolls",
+          "items": [
+            {
+              "id": "i45",
+              "name": "Egg Roll",
+              "price": 120,
+              "image": "https://images.unsplash.com/photo-1604908177522-402a6f2d14c4"
+            },
+            {
+              "id": "i46",
+              "name": "Chicken Roll",
+              "price": 150,
+              "image": "https://images.unsplash.com/photo-1604908177485-7c9e9b3d9f50"
+            },
+            {
+              "id": "i47",
+              "name": "Veg Roll",
+              "price": 100,
+              "image": "https://images.unsplash.com/photo-1625944525533-473f1d3c0c8b"
+            },
+            {
+              "id": "i48",
+              "name": "Paneer Roll",
+              "price": 130,
+              "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092"
+            },
+            {
+              "id": "i49",
+              "name": "Double Egg Chicken Roll",
+              "price": 180,
+              "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246"
+            },
+            {
+              "id": "i50",
+              "name": "Cheese Chicken Roll",
+              "price": 170,
+              "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_10",
+      "name": "Cafe Coffee Day",
+      "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+      "avgRating": 4.3,
+      "cuisines": [
+        "Cafe"
+      ],
+      "costForTwo": 350,
+      "deliveryTime": 25,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Beverages",
+          "items": [
+            {
+              "id": "i51",
+              "name": "Espresso",
+              "price": 120,
+              "image": "https://images.unsplash.com/photo-1511920170033-f8396924c348"
+            },
+            {
+              "id": "i52",
+              "name": "Latte",
+              "price": 160,
+              "image": "https://images.unsplash.com/photo-1523942839745-7848d6d7c2f2"
+            },
+            {
+              "id": "i53",
+              "name": "Mocha",
+              "price": 170,
+              "image": "https://images.unsplash.com/photo-1572441710534-680c0b7d7b3b"
+            },
+            {
+              "id": "i54",
+              "name": "Iced Latte",
+              "price": 190,
+              "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b"
+            },
+            {
+              "id": "i55",
+              "name": "Cappuccino",
+              "price": 150,
+              "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+            },
+            {
+              "id": "i56",
+              "name": "Cold Coffee",
+              "price": 180,
+              "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_11",
+      "name": "Punjabi Dhaba",
+      "image": "https://images.unsplash.com/photo-1528712306091-ed0763094c98?w=400",
+      "avgRating": 4.5,
+      "cuisines": [
+        "Punjabi"
+      ],
+      "costForTwo": 420,
+      "deliveryTime": 30,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Punjabi",
+          "items": [
+            {
+              "id": "i57",
+              "name": "Butter Chicken",
+              "price": 300,
+              "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa9a8d"
+            },
+            {
+              "id": "i58",
+              "name": "Dal Makhani",
+              "price": 220,
+              "image": "https://images.unsplash.com/photo-1601050690598-0b1fef7c3d1c"
+            },
+            {
+              "id": "i59",
+              "name": "Paneer Butter Masala",
+              "price": 260,
+              "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398"
+            },
+            {
+              "id": "i60",
+              "name": "Kadai Chicken",
+              "price": 290,
+              "image": "https://images.unsplash.com/photo-1633945274309-2c16b1c1d2c9"
+            },
+            {
+              "id": "i61",
+              "name": "Chole Masala",
+              "price": 200,
+              "image": "https://images.unsplash.com/photo-1625944525533-473f1d3c0c8b"
+            },
+            {
+              "id": "i62",
+              "name": "Palak Paneer",
+              "price": 240,
+              "image": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_12",
+      "name": "KFC Style",
+      "image": "https://images.unsplash.com/photo-1562967916-eb82221dfb92",
+      "avgRating": 4.1,
+      "cuisines": [
+        "Chicken"
+      ],
+      "costForTwo": 500,
+      "deliveryTime": 28,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Chicken",
+          "items": [
+            {
+              "id": "i63",
+              "name": "Fried Chicken",
+              "price": 320,
+              "image": "https://images.unsplash.com/photo-1562967916-eb82221dfb92"
+            },
+            {
+              "id": "i64",
+              "name": "Chicken Wings",
+              "price": 280,
+              "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086"
+            },
+            {
+              "id": "i65",
+              "name": "Spicy Fried Chicken",
+              "price": 340,
+              "image": "https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58"
+            },
+            {
+              "id": "i66",
+              "name": "BBQ Chicken Wings",
+              "price": 300,
+              "image": "https://images.unsplash.com/photo-1600891964092-4316c288032e"
+            },
+            {
+              "id": "i67",
+              "name": "Chicken Popcorn",
+              "price": 250,
+              "image": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec"
+            },
+            {
+              "id": "i68",
+              "name": "Fish Fingers",
+              "price": 290,
+              "image": "https://images.unsplash.com/photo-1617196038435-1e8f9f7b5f2c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_13",
+      "name": "Subway Style",
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400",
+      "avgRating": 4.0,
+      "cuisines": [
+        "Sandwich"
+      ],
+      "costForTwo": 300,
+      "deliveryTime": 20,
+      "promoted": true,
+      "menu": [
+        {
+          "title": "Sandwich",
+          "items": [
+            {
+              "id": "i25",
+              "name": "Veg Sandwich",
+              "price": 140,
+              "image": "https://images.unsplash.com/photo-1550547660-3a7d2b3c7f7d"
+            },
+            {
+              "id": "i26",
+              "name": "Chicken Sandwich",
+              "price": 180,
+              "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_14",
+      "name": "Ice Cream World",
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=400",
+      "avgRating": 4.4,
+      "cuisines": [
+        "Desserts"
+      ],
+      "costForTwo": 200,
+      "deliveryTime": 15,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Desserts",
+          "items": [
+            {
+              "id": "i27",
+              "name": "Vanilla Ice Cream",
+              "price": 90,
+              "image": "https://images.unsplash.com/photo-1505253213348-cd54c1bdf3f6"
+            },
+            {
+              "id": "i28",
+              "name": "Chocolate Sundae",
+              "price": 120,
+              "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_15",
+      "name": "Juice Junction",
+      "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888",
+      "avgRating": 4.2,
+      "cuisines": [
+        "Beverages"
+      ],
+      "costForTwo": 150,
+      "deliveryTime": 12,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Juices",
+          "items": [
+            {
+              "id": "i29",
+              "name": "Orange Juice",
+              "price": 80,
+              "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888"
+            },
+            {
+              "id": "i30",
+              "name": "Mango Shake",
+              "price": 100,
+              "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_16",
+      "name": "BBQ Nation Style",
+      "image": "https://images.unsplash.com/photo-1558030006-450675393462?w=400",
+      "avgRating": 4.6,
+      "cuisines": [
+        "BBQ"
+      ],
+      "costForTwo": 700,
+      "deliveryTime": 40,
+      "promoted": true,
+      "menu": [
+        {
+          "title": "BBQ",
+          "items": [
+            {
+              "id": "i31",
+              "name": "Grilled Chicken",
+              "price": 400,
+              "image": "https://images.unsplash.com/photo-1555992336-03a23c2a94c6"
+            },
+            {
+              "id": "i32",
+              "name": "BBQ Paneer",
+              "price": 300,
+              "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa9a8d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_17",
+      "name": "Momos Corner",
+      "image": "https://images.unsplash.com/photo-1617191519105-d07b98b10de6?w=400",
+      "avgRating": 4.1,
+      "cuisines": [
+        "Momos"
+      ],
+      "costForTwo": 180,
+      "deliveryTime": 18,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Momos",
+          "items": [
+            {
+              "id": "i33",
+              "name": "Veg Momos",
+              "price": 100,
+              "image": "https://images.unsplash.com/photo-1604908177485-7c9e9b3d9f50"
+            },
+            {
+              "id": "i34",
+              "name": "Chicken Momos",
+              "price": 130,
+              "image": "https://images.unsplash.com/photo-1604908176997-431a4c4c1c72"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_18",
+      "name": "Pasta Street",
+      "image": "https://images.unsplash.com/photo-1473093226795-af9932fe5856?w=400",
+      "avgRating": 4.3,
+      "cuisines": [
+        "Italian"
+      ],
+      "costForTwo": 450,
+      "deliveryTime": 30,
+      "promoted": false,
+      "menu": [
+        {
+          "title": "Pasta",
+          "items": [
+            {
+              "id": "i35",
+              "name": "White Sauce Pasta",
+              "price": 220,
+              "image": "https://images.unsplash.com/photo-1521389508051-d7ffb5dc8c1b"
+            },
+            {
+              "id": "i36",
+              "name": "Red Sauce Pasta",
+              "price": 200,
+              "image": "https://images.unsplash.com/photo-1473093226795-af9932fe5856"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_19",
+      "name": "Thali Meals",
+      "image": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?w=400",
+      "avgRating": 4.5,
+      "cuisines": [
+        "Meals"
+      ],
+      "costForTwo": 250,
+      "deliveryTime": 22,
+      "promoted": true,
+      "menu": [
+        {
+          "title": "Meals",
+          "items": [
+            {
+              "id": "i37",
+              "name": "Veg Thali",
+              "price": 200,
+              "image": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0"
+            },
+            {
+              "id": "i38",
+              "name": "Non-Veg Thali",
+              "price": 300,
+              "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa9a8d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_20",
+      "name": "Street Eats",
+      "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+      "avgRating": 4.0,
+      "cuisines": [
+        "Street Food"
+      ],
+      "costForTwo": 150,
+      "deliveryTime": 15,
+      "promoted": false
+    }
+  ],
+  "menus": [
+    {
+      "id": "res_1",
+      "info": {
+        "name": "Spicy Bites",
+        "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398"
+      },
+      "categories": [
+        {
+          "title": "Main",
+          "items": [
+            {
+              "id": "i1",
+              "name": "Chicken Biryani",
+              "price": 250,
+              "image": "https://images.unsplash.com/photo-1563379091339-03246963d29d"
+            },
+            {
+              "id": "i2",
+              "name": "Paneer Curry",
+              "price": 200,
+              "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa9a8d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_2",
+      "info": {
+        "name": "Green Leaf",
+        "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0"
+      },
+      "categories": [
+        {
+          "title": "South Indian",
+          "items": [
+            {
+              "id": "i3",
+              "name": "Masala Dosa",
+              "price": 120,
+              "image": "https://images.unsplash.com/photo-1589307004394-8f6b6c52d7b1"
+            },
+            {
+              "id": "i4",
+              "name": "Idli",
+              "price": 60,
+              "image": "https://images.unsplash.com/photo-1601050690598-0b1fef7c3d1c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_3",
+      "info": {
+        "name": "Pizza Hub",
+        "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65"
+      },
+      "categories": [
+        {
+          "title": "Pizza",
+          "items": [
+            {
+              "id": "i5",
+              "name": "Margherita",
+              "price": 300,
+              "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65"
+            },
+            {
+              "id": "i6",
+              "name": "Farmhouse",
+              "price": 350,
+              "image": "https://images.unsplash.com/photo-1548365328-9f547fb0953d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_4",
+      "info": {
+        "name": "Burger Town",
+        "image": "https://images.unsplash.com/photo-1550547660-d9450f859349"
+      },
+      "categories": [
+        {
+          "title": "Burgers",
+          "items": [
+            {
+              "id": "i7",
+              "name": "Veg Burger",
+              "price": 120,
+              "image": "https://images.unsplash.com/photo-1550547660-d9450f859349"
+            },
+            {
+              "id": "i8",
+              "name": "Chicken Burger",
+              "price": 150,
+              "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_5",
+      "info": {
+        "name": "Biryani House",
+        "image": "https://images.unsplash.com/photo-1563379091339-03246963d29d"
+      },
+      "categories": [
+        {
+          "title": "Biryani",
+          "items": [
+            {
+              "id": "i9",
+              "name": "Hyderabadi Biryani",
+              "price": 280,
+              "image": "https://images.unsplash.com/photo-1563379091339-03246963d29d"
+            },
+            {
+              "id": "i10",
+              "name": "Veg Biryani",
+              "price": 220,
+              "image": "https://images.unsplash.com/photo-1604908176997-431a4c4c1c72"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_6",
+      "info": {
+        "name": "Tandoori Nights",
+        "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950"
+      },
+      "categories": [
+        {
+          "title": "Tandoori",
+          "items": [
+            {
+              "id": "i11",
+              "name": "Tandoori Chicken",
+              "price": 300,
+              "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950"
+            },
+            {
+              "id": "i12",
+              "name": "Paneer Tikka",
+              "price": 250,
+              "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa9a8d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_7",
+      "info": {
+        "name": "Chinese Wok",
+        "image": "https://images.unsplash.com/photo-1604908176997-431a4c4c1c72"
+      },
+      "categories": [
+        {
+          "title": "Chinese",
+          "items": [
+            {
+              "id": "i13",
+              "name": "Noodles",
+              "price": 180,
+              "image": "https://images.unsplash.com/photo-1604908176997-431a4c4c1c72"
+            },
+            {
+              "id": "i14",
+              "name": "Fried Rice",
+              "price": 170,
+              "image": "https://images.unsplash.com/photo-1604908177522-402a6f2d14c4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_8",
+      "info": {
+        "name": "Dosa Plaza",
+        "image": "https://images.unsplash.com/photo-1589307004394-8f6b6c52d7b1"
+      },
+      "categories": [
+        {
+          "title": "Dosa",
+          "items": [
+            {
+              "id": "i15",
+              "name": "Plain Dosa",
+              "price": 80,
+              "image": "https://images.unsplash.com/photo-1589307004394-8f6b6c52d7b1"
+            },
+            {
+              "id": "i16",
+              "name": "Rava Dosa",
+              "price": 100,
+              "image": "https://images.unsplash.com/photo-1601050690598-0b1fef7c3d1c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_9",
+      "info": {
+        "name": "Rolls King",
+        "image": "https://images.unsplash.com/photo-1604908177522-402a6f2d14c4"
+      },
+      "categories": [
+        {
+          "title": "Rolls",
+          "items": [
+            {
+              "id": "i17",
+              "name": "Egg Roll",
+              "price": 120,
+              "image": "https://images.unsplash.com/photo-1604908177522-402a6f2d14c4"
+            },
+            {
+              "id": "i18",
+              "name": "Chicken Roll",
+              "price": 150,
+              "image": "https://images.unsplash.com/photo-1604908177485-7c9e9b3d9f50"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_10",
+      "info": {
+        "name": "Cafe Coffee Day",
+        "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+      },
+      "categories": [
+        {
+          "title": "Beverages",
+          "items": [
+            {
+              "id": "i19",
+              "name": "Cappuccino",
+              "price": 150,
+              "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+            },
+            {
+              "id": "i20",
+              "name": "Cold Coffee",
+              "price": 180,
+              "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_11",
+      "info": {
+        "name": "Punjabi Dhaba",
+        "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa9a8d"
+      },
+      "categories": [
+        {
+          "title": "Punjabi",
+          "items": [
+            {
+              "id": "i21",
+              "name": "Butter Chicken",
+              "price": 300,
+              "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa9a8d"
+            },
+            {
+              "id": "i22",
+              "name": "Dal Makhani",
+              "price": 220,
+              "image": "https://images.unsplash.com/photo-1601050690598-0b1fef7c3d1c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_12",
+      "info": {
+        "name": "KFC Style",
+        "image": "https://images.unsplash.com/photo-1562967916-eb82221dfb92"
+      },
+      "categories": [
+        {
+          "title": "Chicken",
+          "items": [
+            {
+              "id": "i23",
+              "name": "Fried Chicken",
+              "price": 320,
+              "image": "https://images.unsplash.com/photo-1562967916-eb82221dfb92"
+            },
+            {
+              "id": "i24",
+              "name": "Chicken Wings",
+              "price": 280,
+              "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_13",
+      "info": {
+        "name": "Subway Style",
+        "image": "https://images.unsplash.com/photo-1550547660-3a7d2b3c7f7d"
+      },
+      "categories": [
+        {
+          "title": "Sandwich",
+          "items": [
+            {
+              "id": "i25",
+              "name": "Veg Sandwich",
+              "price": 140,
+              "image": "https://images.unsplash.com/photo-1550547660-3a7d2b3c7f7d"
+            },
+            {
+              "id": "i26",
+              "name": "Chicken Sandwich",
+              "price": 180,
+              "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_14",
+      "info": {
+        "name": "Ice Cream World",
+        "image": "https://images.unsplash.com/photo-1505253213348-cd54c1bdf3f6"
+      },
+      "categories": [
+        {
+          "title": "Desserts",
+          "items": [
+            {
+              "id": "i27",
+              "name": "Vanilla Ice Cream",
+              "price": 90,
+              "image": "https://images.unsplash.com/photo-1505253213348-cd54c1bdf3f6"
+            },
+            {
+              "id": "i28",
+              "name": "Chocolate Sundae",
+              "price": 120,
+              "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_15",
+      "info": {
+        "name": "Juice Junction",
+        "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888"
+      },
+      "categories": [
+        {
+          "title": "Juices",
+          "items": [
+            {
+              "id": "i29",
+              "name": "Orange Juice",
+              "price": 80,
+              "image": "https://images.unsplash.com/photo-1553530666-ba11a7da3888"
+            },
+            {
+              "id": "i30",
+              "name": "Mango Shake",
+              "price": 100,
+              "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_16",
+      "info": {
+        "name": "BBQ Nation Style",
+        "image": "https://images.unsplash.com/photo-1555992336-03a23c2a94c6"
+      },
+      "categories": [
+        {
+          "title": "BBQ",
+          "items": [
+            {
+              "id": "i31",
+              "name": "Grilled Chicken",
+              "price": 400,
+              "image": "https://images.unsplash.com/photo-1555992336-03a23c2a94c6"
+            },
+            {
+              "id": "i32",
+              "name": "BBQ Paneer",
+              "price": 300,
+              "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa9a8d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_17",
+      "info": {
+        "name": "Momos Corner",
+        "image": "https://images.unsplash.com/photo-1604908177485-7c9e9b3d9f50"
+      },
+      "categories": [
+        {
+          "title": "Momos",
+          "items": [
+            {
+              "id": "i33",
+              "name": "Veg Momos",
+              "price": 100,
+              "image": "https://images.unsplash.com/photo-1604908177485-7c9e9b3d9f50"
+            },
+            {
+              "id": "i34",
+              "name": "Chicken Momos",
+              "price": 130,
+              "image": "https://images.unsplash.com/photo-1604908176997-431a4c4c1c72"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_18",
+      "info": {
+        "name": "Pasta Street",
+        "image": "https://images.unsplash.com/photo-1521389508051-d7ffb5dc8c1b"
+      },
+      "categories": [
+        {
+          "title": "Pasta",
+          "items": [
+            {
+              "id": "i35",
+              "name": "White Sauce Pasta",
+              "price": 220,
+              "image": "https://images.unsplash.com/photo-1521389508051-d7ffb5dc8c1b"
+            },
+            {
+              "id": "i36",
+              "name": "Red Sauce Pasta",
+              "price": 200,
+              "image": "https://images.unsplash.com/photo-1473093226795-af9932fe5856"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_19",
+      "info": {
+        "name": "Thali Meals",
+        "image": "https://images.unsplash.com/photo-1601050690598-0b1fef7c3d1c"
+      },
+      "categories": [
+        {
+          "title": "Meals",
+          "items": [
+            {
+              "id": "i37",
+              "name": "Veg Thali",
+              "price": 180,
+              "image": "https://images.unsplash.com/photo-1601050690598-0b1fef7c3d1c"
+            },
+            {
+              "id": "i38",
+              "name": "Non-Veg Thali",
+              "price": 250,
+              "image": "https://images.unsplash.com/photo-1563379091339-03246963d29d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "res_20",
+      "info": {
+        "name": "Street Eats",
+        "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092"
+      },
+      "categories": [
+        {
+          "title": "Street Food",
+          "items": [
+            {
+              "id": "i39",
+              "name": "Pani Puri",
+              "price": 60,
+              "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092"
+            },
+            {
+              "id": "i40",
+              "name": "Samosa",
+              "price": 40,
+              "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa9a8d"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cart": []
+}

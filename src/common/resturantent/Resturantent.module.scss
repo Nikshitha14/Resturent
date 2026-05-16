@@ -1,0 +1,30 @@
+@use '../../styles/variables/media.scss' as media;
+
+.page {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+}
+
+.heading {
+    padding: 0 10px;
+    flex-shrink: 0; 
+}
+
+.container {
+    display: flex;
+    column-gap: 10px;
+}
+
+.wrapper {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 16px;
+    padding: 10px;
+    align-items: stretch;
+    overflow-y: auto; 
+    padding-bottom: 80px;
+}

@@ -1,0 +1,12 @@
+@use '../../styles/variables/theme.scss' as media;
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 16px) !important;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    background-color: black;
+    color: white;
+}

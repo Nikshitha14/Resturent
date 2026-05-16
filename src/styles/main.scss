@@ -1,0 +1,218 @@
+
+
+@use '../styles/variables/media.scss' as media;
+@use '../styles/variables/theme.scss' as theme;
+@import '../styles/variables/index.scss';
+
+html {
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+html,
+body,
+#__next {
+  width: 100vw;
+  height: 100vh;
+  /* Use vh as a fallback for browsers that do not support Custom Properties */
+  height: calc(var(--vh, 1vh) * 100);
+  overflow: hidden;
+  overscroll-behavior: none;
+  margin: 0px !important;
+}
+
+/*blue flash on mobile is the default tap highlight*/
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* -------------------------------- 
+Scroll Bar
+-------------------------------- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  // background: $schemes-light-surface-variant;
+
+  @include theme.dark-mode {
+    // background: $schemes-dark-surface-variant;
+  }
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  border-radius: 50px;
+  // background: $schemes-dark-on-surface;
+}
+
+/* This used to work for the parent element of button divs */
+/* But it does not work with newer browsers, the below doesn't hide the play button parent div */
+
+*::-webkit-media-controls-panel {
+  display: none !important;
+  -webkit-appearance: none;
+}
+
+/* Old shadow dom for play button */
+
+*::-webkit-media-controls-play-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+
+/* New shadow dom for play button */
+
+/* This one works! */
+
+*::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+
+.swipeable-list-item {
+  .swipeable-list-item__leading-actions {
+    &.test-actions-opened {
+      overflow: unset;
+
+      &::after {
+        @include media.before-desktop {
+          content: '';
+          position: absolute;
+          height: 100%;
+          width: 15px;
+          background-color: var(--material-theme-extended-info-light-color, #006780);
+          right: -15px;
+          top: 0;
+          z-index: -1;
+        }
+      }
+    }
+  }
+
+  .swipeable-list-item__trailing-actions {
+    &.test-actions-opened {
+      overflow: unset;
+
+      &::before {
+        @include media.before-desktop {
+          content: '';
+          position: absolute;
+          height: 100%;
+          width: 15px;
+          background-color: var(--material-theme-sys-light-error, #ff3b30);
+          left: -15px;
+          top: 0;
+          z-index: -1;
+        }
+      }
+    }
+  }
+}
+
+.push-notification {
+  position: absolute;
+  z-index: 1;
+}
+
+.dropzone {
+  position: fixed;
+  right: 50%;
+  transform: translateX(50%);
+  bottom: 142px;
+  z-index: -1;
+}
+
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration {
+  display: none;
+}
+
+.MuiPopover-root-MuiMenu-root {
+  z-index: 0 !important;
+}
+
+.gmnoprint,
+.gm-style-cc {
+  display: none !important;
+}
+
+#emojiContainer {
+  &.emojiZoomOut {
+    animation: zoom-out 0.75s linear;
+  }
+}
+
+@keyframes zoom-out {
+  0% {
+    transform: scale(1, 1);
+  }
+
+  100% {
+    transform: scale(0, 0);
+  }
+}
+
+.audio-recorder {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  z-index: 999 !important;
+  background-color: unset !important;
+  box-shadow: unset !important;
+  border-radius: unset !important;
+  width: 0 !important;
+  height: 100% !important;
+}
+
+.audio-recorder img {
+  padding: 0 !important;
+}
+
+.audio-recorder img {
+  display: none !important;
+}
+
+.notRecording {
+  display: flex;
+  justify-content: flex-end;
+  align-content: center;
+  flex-wrap: wrap;
+
+  canvas {
+    height: 40px !important;
+    width: 500px !important;
+  }
+}
+
+.MuiButtonBase-root-MuiButton-root:not([disabled]):hover {
+  background: transparent !important;
+}
+
+.MuiTouchRipple-root {
+  visibility: hidden !important;
+}
+
+.custom-flag-dropdown {
+  background: transparent !important;
+  border: none !important;
+}
+
+.react-tel-input .country-list .search-box {
+  background-color: transparent !important;
+  color: #000;
+}
+
+.react-tel-input .form-control {
+  font-size: 16px !important;
+}

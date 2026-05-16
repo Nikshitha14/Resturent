@@ -1,0 +1,24 @@
+@use '../../styles/variables/theme.scss' as media;
+
+.wrapper{
+    display: flex;;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    background-color: #8C1F28;
+    color:white
+}
+
+.ulcontainer {
+    display: inline-flex;
+    gap: 1rem;
+
+    & li{
+        list-style: none; 
+    }
+}
+
+.ulcontainer a {
+  text-decoration: none;
+  color: inherit; 
+}
